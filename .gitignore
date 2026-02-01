@@ -1,0 +1,4 @@
+#No se va a considerar todas estas carpetas
+.idea
+__pycache__
+*.pyc
